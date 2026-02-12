@@ -1,17 +1,11 @@
-import CartWidget from "./CartWidget"
+import { Link } from "react-router-dom"
 
 function NavBar() {
   return (
-    <nav>
-      <h2>Mi Tienda</h2>
-
-      <ul>
-        <li>Inicio</li>
-        <li>Productos</li>
-        <li>Contacto</li>
-      </ul>
-
-      <CartWidget />
+    <nav style={{ display: "flex", gap: "20px", padding: "10px" }}>
+      <Link to="/">Inicio</Link>
+      <Link to="/category/cocina">Cocina</Link>
+      <Link to="/category/electronica">Electrónica</Link>
     </nav>
   )
 }

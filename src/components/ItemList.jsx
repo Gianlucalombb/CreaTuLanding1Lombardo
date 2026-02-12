@@ -1,0 +1,13 @@
+import Item from "./Item"
+
+function ItemList({ products }) {
+  return (
+    <ul>
+      {products.map((product) => (
+        <Item key={product.id} product={product} />
+      ))}
+    </ul>
+  )
+}
+
+export default ItemList
